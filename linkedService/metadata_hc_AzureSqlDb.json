@@ -1,0 +1,23 @@
+{
+	"name": "metadata_hc_AzureSqlDb",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "helthcare-server.database.windows.net",
+			"database": "healthcare_DB",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "Dineshkd",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_healthcare_KeyVault1",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "metadata-DB-vault"
+			}
+		}
+	}
+}
